@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&display=swap');
+
+
+.title p {
+          background: linear-gradient(to right, #f59e0b, #fbbf24);
+      color: #0f172a;
+      text-align: center;
+      padding: 12px;
+      font-weight: bold;
+      box-shadow: 0 10px 12px rgb(0 0 0 / 0.3);
+      text-shadow: 1px 1px 2px rgb(0 0 0 / 0.4);
+      font-family: "Jacquarda Bastarda 9";
+      font-size: 30px;
+      border-radius: 30px;
+      margin: 30px;
+}
+
+body {
+    background: linear-gradient(to right, #409ae4, #073ca5);
+    color: white;
+    font-family: "Mogra";
+
+}
+
+.hero img {
+    border-radius: 50%;
+    height: 170px;
+    width: 170px;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    
+}
+
+    .navbar {
+      float: right;
+      list-style: none;
+      margin-top: 5px;
+    }
+
+        .navbar  li {
+      display: inline-block;
+      margin-left: 50px;
+    }
+
+    .navbar  li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      text-transform: uppercase;
+      position: relative;
+    }
+
+    .navbar li a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      left: 50;
+      bottom: -4px;
+      background-color: #3b82f6;
+      transition: width 0.3s;
+    }
+
+    .navbar li a:hover::after {
+      width: 100%;
+    }
+
+    
+.hero h1{
+    font-family: "Mogra";
+    font-size: 30px;
+
+    }
+
+.hero h2{
+    font-family: "Mogra";
+    font-size: 25px;
+    line-height:0px;
+    text-align: center;
+}
+
+.hero h3{
+    font-family: "Mogra" ;
+    font-size: 15px;
+    line-height: 1px;
+    text-align: center;
+}
+
