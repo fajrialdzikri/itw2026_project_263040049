@@ -1,9 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
 
 
-.title p {
-          background: linear-gradient(to right, #f59e0b, #fbbf24);
+.Title h1 {
+      background: linear-gradient(to right, #f59e0b, #fbbf24);
       color: #0f172a;
       text-align: center;
       padding: 12px;
@@ -14,6 +15,15 @@
       font-size: 30px;
       border-radius: 30px;
       margin: 30px;
+}
+
+body .nav .tag {
+    display: inline-block;
+    background-color: #06b6d4;
+    padding:6px 16px;
+    margin: 0 5px;
+    border-radius: 20px;
+    font-size: 0.9em;
 }
 
 body {
@@ -33,45 +43,12 @@ body {
     
 }
 
-    .navbar {
-      float: right;
-      list-style: none;
-      margin-top: 5px;
-    }
-
-        .navbar  li {
-      display: inline-block;
-      margin-left: 50px;
-    }
-
-    .navbar  li a {
-      color: #fff;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: bold;
-      text-transform: uppercase;
-      position: relative;
-    }
-
-    .navbar li a::after {
-      content: '';
-      position: absolute;
-      width: 0;
-      height: 2px;
-      left: 50;
-      bottom: -4px;
-      background-color: #3b82f6;
-      transition: width 0.3s;
-    }
-
-    .navbar li a:hover::after {
-      width: 100%;
-    }
 
     
 .hero h1{
     font-family: "Mogra";
     font-size: 30px;
+    text-align: center;
 
     }
 
@@ -87,5 +64,38 @@ body {
     font-size: 15px;
     line-height: 1px;
     text-align: center;
+}
+
+    main .about {
+      
+      padding: 0px;
+      border-radius: 16px;
+      margin-bottom: 0px;
+      border: 1px solid #f1f8f5;
+      box-shadow: 0 10px 30px rgba(12, 0, 0, 0.934);
+    }
+
+main .about h2{
+    margin: 20px;
+}
+
+main .about p{ 
+    margin: 20px;
+}
+
+.about p {
+    font-family: "Zeyada";
+    font-size: 20px;
+    font-weight: bold;
+}
+.footer {
+    background-color: crimson;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index:201;
 }
 
