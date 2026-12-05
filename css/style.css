@@ -88,6 +88,15 @@ main .about p{
     font-size: 20px;
     font-weight: bold;
 }
+
+
+
+main .skill img{
+      border-radius: 10px;
+      box-shadow: 0 10px 30px white;
+      margin: 10px;
+}
+
 .footer {
     background-color: crimson;
     color: white;
